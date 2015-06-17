@@ -1,0 +1,1 @@
+![Yetis don't get cold](http://gyazo.com/ba4c4d44584f6b782e1ec710e1bb6116)
